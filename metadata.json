@@ -1,0 +1,6 @@
+{
+  "name": "Kerala Drive",
+  "description": "Drive authentic Kerala vehicles including a KSRTC bus, autorickshaw, and 4x4 offroad jeep across misty Munnar hairpins, busy village roads, and muddy Wayanad monsoon tracks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
